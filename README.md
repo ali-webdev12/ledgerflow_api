@@ -26,21 +26,21 @@
 
 ## Database Design & Integrity
 ### Users
-* id
-* username
-* password
+* `id` INTEGER Primary key
+* `username` TEXT Unique
+* `password` TEXT
 ### Accounts
-* account_id
-* owner_id
-* balance
-* status
+* `account_id` INTEGER Primary key
+* `owner_id` INTEGER Foreign key referencing `users.id`
+* `balance` INTEGER
+* `status` TEXT (`frozen`, `active`)
 ### Ledger
-* id
-* amount
-* source_account
-* destination_account
-* kind
-* date_transfer
+* `id` INTEGER Primary key
+* `amount` INTEGER
+* `source_account` INTEGER
+* `destination_account` INTEGER
+* `kind` TEXT (`deposit`, `withdrawal`, `transfer`)
+* `date_transfer` TEXT 
 
 ## API Endpoints
 
@@ -58,7 +58,7 @@
 | PATCH  | /accounts/status/  |
 | POST  | /trans/deposit |
 | POST  | /trans/withdraw |
-| POST  | //trans/transsfer |
+| POST  | /trans/transfer |
 | GET  | /trans/get_ledger/{account_id} |
 
 ## How to Run Locally
