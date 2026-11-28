@@ -4,8 +4,7 @@
 
 
 ## Features
-- JWT-based authentication
-- Password hashing
+- JWT-based authentication and password hashing (`pwdlib`)
 - Account creation and management
 - Account status control: `active` or `frozen`
 - Deposits, withdrawals, and transfers
@@ -15,14 +14,11 @@
 - Automatic API documentation with Swagger UI
 
 ## Tech Stack
-- Python
-- FastAPI
-- SQLite
-- Pydantic
-- PyJWT
-- pwdlib
-- python-dotenv
-- Uvicorn
+- **Database:** Python
+- **Framework:** FastAPI
+- **Database:** SQLite
+- **Validation & Auth:** Pydantic، PyJWT، pwdlib
+- **Configuration & Server:** python-dotenv، Uvicorn
 
 ## Database Design & Integrity
 ### Users
