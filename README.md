@@ -43,18 +43,19 @@
 * date_transfer
 
 ## API Endpoints
-- اذكر أهم المسارات (Auth, Accounts, Transactions) وطريقتها (GET, POST, PATCH...).
 
-| Column 1 | Column 2 |
+| Method | Endpoint |
 | -------- | -------- |
 | POST  | /users/register  |
 | POST  | /users/login  |
 | GET  | /users/me  |
+| ---  | -------  |
 | POST  | /accounts/add/{balance}  | 
 | GET  | /accounts/get/{account_id}  |
 | GET  | /accounts/get_all  |
-| DELETE  | /accounts/status/  |
-| PATCH  | Row 2 B  |
+| DELETE  | /accounts/delete/{account_id} |
+| ---  | ------- |
+| PATCH  | /accounts/status/  |
 | POST  | /trans/deposit |
 | POST  | /trans/withdraw |
 | POST  | //trans/transsfer |
@@ -64,3 +65,9 @@
 1. خطوة نسخ المشروع وتثبيت المكتبات (`requirements.txt`)
 2. إعداد ملف `.env`
 3. تشغيل السيرفر (`uvicorn main:app --reload`)
+
+1. Clone the repository and enter its directory:
+```
+git clone https://github.com/ali-webdev12/ledgerflow_api.git
+cd ledgerflow_api
+```
