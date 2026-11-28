@@ -14,7 +14,7 @@
 - Automatic API documentation with Swagger UI
 
 ## Tech Stack
-- **Database:** Python
+- **Language:** Python
 - **Framework:** FastAPI
 - **Database:** SQLite
 - **Validation & Auth:** Pydantic، PyJWT، pwdlib
