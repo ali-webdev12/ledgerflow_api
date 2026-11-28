@@ -25,16 +25,16 @@
 - Uvicorn
 
 ## Database Design & Integrity
-# Users
+### Users
 * id
 * username
 * password
-# Accounts
+### Accounts
 * account_id
 * owner_id
 * balance
 * status
-# Ledger
+### Ledger
 * id
 * amount
 * source_account
@@ -45,10 +45,20 @@
 ## API Endpoints
 - اذكر أهم المسارات (Auth, Accounts, Transactions) وطريقتها (GET, POST, PATCH...).
 
-| Column 1 | Column 2 | Column 3 |
-| -------- | -------- | -------- |
-| Row 1 A  | Row 1 B  | Row 1 C  |
-| Row 2 A  | Row 2 B  | Row 2 C  |
+| Column 1 | Column 2 |
+| -------- | -------- |
+| POST  | /users/register  |
+| POST  | /users/login  |
+| GET  | /users/me  |
+| POST  | /accounts/add/{balance}  | 
+| GET  | /accounts/get/{account_id}  |
+| GET  | /accounts/get_all  |
+| DELETE  | /accounts/status/  |
+| PATCH  | Row 2 B  |
+| POST  | /trans/deposit |
+| POST  | /trans/withdraw |
+| POST  | //trans/transsfer |
+| GET  | /trans/get_ledger/{account_id} |
 
 ## How to Run Locally
 1. خطوة نسخ المشروع وتثبيت المكتبات (`requirements.txt`)
