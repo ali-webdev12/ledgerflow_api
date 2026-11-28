@@ -62,12 +62,34 @@
 | GET  | /trans/get_ledger/{account_id} |
 
 ## How to Run Locally
-1. خطوة نسخ المشروع وتثبيت المكتبات (`requirements.txt`)
-2. إعداد ملف `.env`
-3. تشغيل السيرفر (`uvicorn main:app --reload`)
 
 1. Clone the repository and enter its directory:
 ```
 git clone https://github.com/ali-webdev12/ledgerflow_api.git
 cd ledgerflow_api
 ```
+2. Create and activate a virtual environment:
+```
+python -m venv .venv
+```
+```
+# macOS/Linux
+source .venv/bin/activate
+```
+```
+# Windows
+.venv\Scripts\activate
+```
+3. Install the dependencies:
+'''
+pip install -r requirements.txt
+'''
+4. Create a .env file in the project root and set a secret key:
+'''
+SECRET_KEY=replace-with-a-secure-random-secret
+'''
+5. Start the Server:
+'''
+uvicorn main:app --reload --host 127.0.0.1 --port 3000
+'''
+The API documentation is available at http://127.0.0.1:3000/docs. The SQLite database and tables are initialized when the application starts.
